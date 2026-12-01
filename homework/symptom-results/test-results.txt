@@ -1,0 +1,71 @@
+TDD RED patikra: node --test homework/symptom-intake/demo-modal.test.mjs nepraėjo, nes trūko demo-modal.mjs (ERR_MODULE_NOT_FOUND); tai patvirtino, kad elgsena dar neįgyvendinta.
+
+Galutinis GREEN patikrinimas:
+TAP version 13
+# Subtest: demo modalas yra aiškiai atskirtas nuo simptomų formos
+ok 1 - demo modalas yra aiškiai atskirtas nuo simptomų formos
+  ---
+  duration_ms: 0.839997
+  type: 'test'
+  ...
+# Subtest: demo modalas rodo tik neutralius vietaženklius, ne medicininį turinį
+ok 2 - demo modalas rodo tik neutralius vietaženklius, ne medicininį turinį
+  ---
+  duration_ms: 0.380413
+  type: 'test'
+  ...
+# Subtest: modalo valdymas neatlieka tinklo ar naršyklės saugyklos veiksmų
+ok 3 - modalo valdymas neatlieka tinklo ar naršyklės saugyklos veiksmų
+  ---
+  duration_ms: 5.668862
+  type: 'test'
+  ...
+# Subtest: atidaro modalą, fokusuoja uždarymo mygtuką ir jį uždaro
+ok 4 - atidaro modalą, fokusuoja uždarymo mygtuką ir jį uždaro
+  ---
+  duration_ms: 0.953357
+  type: 'test'
+  ...
+# Subtest: uždaro modalą mygtuku ir grąžina fokusą jį atvėrusiam mygtukui
+ok 5 - uždaro modalą mygtuku ir grąžina fokusą jį atvėrusiam mygtukui
+  ---
+  duration_ms: 0.350132
+  type: 'test'
+  ...
+# Subtest: Escape atšaukia modalą ir grąžina fokusą jį atvėrusiam mygtukui
+ok 6 - Escape atšaukia modalą ir grąžina fokusą jį atvėrusiam mygtukui
+  ---
+  duration_ms: 0.304452
+  type: 'test'
+  ...
+# Subtest: atmeta tuščią ir trumpesnį nei 10 simbolių aprašymą
+ok 7 - atmeta tuščią ir trumpesnį nei 10 simbolių aprašymą
+  ---
+  duration_ms: 0.761945
+  type: 'test'
+  ...
+# Subtest: priima 10–500 simbolių aprašymą
+ok 8 - priima 10–500 simbolių aprašymą
+  ---
+  duration_ms: 0.138401
+  type: 'test'
+  ...
+# Subtest: atmeta daugiau nei 500 simbolių
+ok 9 - atmeta daugiau nei 500 simbolių
+  ---
+  duration_ms: 0.122441
+  type: 'test'
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 159.882213
+
+Test exit code: 0
+
+Naršyklės patikra ir ekrano nuotrauka: neatlikta; Browser Automation Chromium nepasileido, nes aplinkoje trūksta libnspr4.so ir kitų sisteminių bibliotekų. Nėra alternatyvios sistemos naršyklės.

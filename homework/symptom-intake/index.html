@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="lt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f2e9">
+  <meta name="description" content="Medarnės simptomų aprašymo sąveikos prototipas.">
+  <title>Aprašyk, kas rūpi — Medarnė</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="../../index.html" aria-label="Medarnė — pagrindinis puslapis"><span class="logo" aria-hidden="true">m</span>medarnė</a>
+    <span class="prototype-label">Sąveikos prototipas</span>
+  </header>
+  <main class="layout">
+    <a class="back-link" href="../../index.html">← Apie Medarnę</a>
+    <section class="card" aria-labelledby="page-title">
+      <p class="eyebrow">Pirmas žingsnis</p>
+      <h1 id="page-title">Kas jums rūpi?</h1>
+      <p class="intro">Savais žodžiais aprašykite, kas paskatino jus ieškoti informacijos. Nerašykite savo vardo, kontaktų ar kito asmens duomenų.</p>
+      <div class="notice" role="note"><strong>Demonstracinė versija.</strong> Šis prototipas simptomų nevertina ir diagnozės ar gydymo rekomendacijų neteikia. Jei nerimaujate dėl savo sveikatos, kreipkitės į sveikatos priežiūros specialistą. Skubios grėsmės atveju skambinkite 112.</div>
+      <form id="symptom-form" novalidate>
+        <label for="description">Trumpas aprašymas</label>
+        <textarea id="description" name="description" rows="5" minlength="10" maxlength="500" aria-describedby="field-help field-error" placeholder="Pavyzdžiui: noriu geriau suprasti, kokius klausimus aptarti su gydytoju."></textarea>
+        <div class="field-meta"><span id="field-help">Įrašykite 10–500 simbolių. Bandymui naudokite tik išgalvotą tekstą.</span><span id="char-count" aria-live="polite">0 / 500</span></div>
+        <p class="error" id="field-error" role="alert" hidden>Aprašymą turi sudaryti bent 10 simbolių.</p>
+        <button type="submit">Tęsti <span aria-hidden="true">→</span></button>
+      </form>
+      <p class="success" id="success-message" role="status" aria-live="polite" hidden>Aprašymas priimtas šiame demonstraciniame ekrane. Jis nebuvo išsiųstas ar išsaugotas, ir joks medicininis vertinimas neatliktas.</p>
+      <button class="preview-button" id="open-demo" type="button">Peržiūrėti demonstracinį maketą</button>
+      <p class="privacy-note">Privatumas: šiame prototipe įvestis lieka tik dabartiniame puslapyje ir nėra siunčiama ar išsaugoma.</p>
+    </section>
+  </main>
+  <dialog id="demo-dialog" aria-labelledby="demo-title" aria-describedby="demo-description">
+    <div class="dialog-content">
+      <p class="eyebrow">Demonstracinė peržiūra</p>
+      <h2 id="demo-title">Rezultatų ekrano maketas</h2>
+      <p id="demo-description" class="dialog-notice">Tai tik demonstracinio maketo peržiūra. Ji neanalizuoja jūsų įvesties ir nepateikia medicininio vertinimo.</p>
+      <section class="placeholder-card" aria-label="Rezultatų maketo vietaženkliai">
+        <h3>[Rezultato antraštė]</h3>
+        <p>[Vietaženklių turinys]</p>
+        <p>[Papildomos informacijos vieta]</p>
+      </section>
+      <button class="dialog-close" id="close-demo" type="button">Uždaryti</button>
+    </div>
+  </dialog>
+  <footer>Medarnė — kuriamas projektas, ne medicinos paslauga.</footer>
+  <script type="module" src="app.mjs"></script>
+</body>
+</html>
